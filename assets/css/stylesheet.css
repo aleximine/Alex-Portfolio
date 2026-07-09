@@ -255,6 +255,7 @@ footer {
     position: fixed;
 }
 
+footer a:visited,
 footer a {
     color: #212121;
 }
