@@ -360,6 +360,60 @@ footer a {
     flex-grow: 2;
 } */
 
+
+
+/* Cards */
+
+*:has(.card-container) {
+  justify-content: space-evenly;
+}
+.card-container {
+  color: white;
+  height: 350px;
+  width: 300px;
+  padding: 0;
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  align-content: end;
+  justify-content: stretch;
+  transition: padding .5s;
+}
+
+.card-container p {
+  font-size: 12pt;
+  padding: 16px;
+  margin: 0;
+  /* display: inline; */
+  background-color: inherit;
+  display: initial;
+}
+
+.card-stack {
+  width: fit-content;
+  background-color: inherit;
+  /* display: inline; */
+}
+
+.card-title {
+    color: white;
+}
+
+/* Change the size of cards on hover */
+.card-container:hover {
+  padding: 0px 24px;
+}
+
+.card-container a {
+    color: white;
+}
+
+.card-container a:visited {
+    color: #212121;
+}
+
+
+
 /* Sensitive Blur */
 
 .sensitive {
@@ -414,6 +468,9 @@ footer a {
     #doormat {
         padding: 20px 0px;
     }
+    .card-container {
+        width: 46%;
+    }
 }
 
 /* Mobile */
@@ -423,6 +480,9 @@ footer a {
     }
     #doormat {
         padding: 8px 0px;
+    }
+    .card-container {
+        width: 100%;
     }
 }
 
